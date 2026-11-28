@@ -1,42 +1,42 @@
 {
- "name": "taxhance",
- "description": "Taxhance MCP: work with tax returns in Drake Tax and ProConnect Tax from Claude.",
- "owner": {
-  "name": "Taxhance"
- },
- "plugins": [
-  {
-   "name": "drake-mcp",
-   "description": "Drake MCP, for Windows. Work with Drake Tax returns from Claude: find clients, read any Drake page, add or correct a form or page with a preview, and undo.",
-   "version": "0.6.5",
-   "homepage": "https://mcp.taxhance.com/drake",
-   "source": {
-    "source": "archive",
-    "url": "https://releases.taxhance.com/drake-for-claude/drake-for-claude-0.6.5.zip",
-    "sha256": "49644af6d4a987ac53e88a9727f85e968acf86e0c249b06619350c640c352202"
-   }
+  "name": "taxhance",
+  "description": "Taxhance MCP: work with tax returns in Drake Tax and ProConnect Tax from Claude.",
+  "owner": {
+    "name": "Taxhance"
   },
-  {
-   "name": "proconnect-mcp",
-   "description": "ProConnect MCP, for Windows. Work with ProConnect Tax returns from Claude: find clients, read a return's screens, fill in boxes, and add state and city returns.",
-   "version": "0.1.3",
-   "homepage": "https://mcp.taxhance.com/proconnect",
-   "source": {
-    "source": "archive",
-    "url": "https://releases.taxhance.com/proconnect-for-claude/proconnect-for-claude-0.1.3.zip",
-    "sha256": "5eb46aee218c16c45fe15647d5faaba65c5c671b8a04efdbc8f4f734e1874aad"
-   }
-  },
-  {
-   "name": "proconnect-mcp-mac",
-   "description": "ProConnect MCP, for a Mac with Apple silicon (beta). The same plugin as proconnect-mcp; install one of the two, not both.",
-   "version": "0.1.3",
-   "homepage": "https://mcp.taxhance.com/proconnect",
-   "source": {
-    "source": "archive",
-    "url": "https://releases.taxhance.com/proconnect-for-claude/proconnect-for-claude-mac-0.1.3.zip",
-    "sha256": "ce7f5dc5c1db819af4f296ce6053392a3df3a3dcd12aa70328c7914dc0c8a9b4"
-   }
-  }
- ]
+  "plugins": [
+    {
+      "name": "drake-mcp",
+      "description": "Drake MCP, for Windows. Work with Drake Tax returns from Claude: find clients, read any Drake page, add or correct a form or page with a preview, and undo.",
+      "version": "0.6.5",
+      "homepage": "https://mcp.taxhance.com/drake",
+      "source": {
+        "source": "archive",
+        "url": "https://releases.taxhance.com/drake-for-claude/drake-for-claude-0.6.5.zip",
+        "sha256": "49644af6d4a987ac53e88a9727f85e968acf86e0c249b06619350c640c352202"
+      }
+    },
+    {
+      "name": "proconnect-mcp",
+      "description": "ProConnect MCP, for Windows. Work with ProConnect Tax returns from Claude: find clients, read a return's screens, fill in boxes, and add state and city returns.",
+      "version": "0.1.3",
+      "homepage": "https://mcp.taxhance.com/proconnect",
+      "source": {
+        "source": "archive",
+        "url": "https://releases.taxhance.com/proconnect-for-claude/proconnect-for-claude-0.1.3.zip",
+        "sha256": "5eb46aee218c16c45fe15647d5faaba65c5c671b8a04efdbc8f4f734e1874aad"
+      }
+    },
+    {
+      "name": "proconnect-mcp-mac",
+      "description": "ProConnect MCP, for a Mac with Apple silicon (beta). The same plugin as proconnect-mcp; install one of the two, not both.",
+      "version": "0.1.3",
+      "homepage": "https://mcp.taxhance.com/proconnect",
+      "source": {
+        "source": "archive",
+        "url": "https://releases.taxhance.com/proconnect-for-claude/proconnect-for-claude-mac-0.1.3.zip",
+        "sha256": "ce7f5dc5c1db819af4f296ce6053392a3df3a3dcd12aa70328c7914dc0c8a9b4"
+      }
+    }
+  ]
 }
