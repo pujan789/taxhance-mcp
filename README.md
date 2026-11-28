@@ -13,7 +13,7 @@ Plugins that let Claude work inside your tax software. This repository is the pl
 Add the marketplace once:
 
 ```
-/plugin marketplace add pujan789/taxhance-mcp
+/plugin marketplace add https://releases.taxhance.com/marketplace.json
 ```
 
 Then install the plugin for your tax software:
