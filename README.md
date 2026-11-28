@@ -29,9 +29,13 @@ Install the plugin on the computer where your tax software runs. The first time 
 
 ## Get a new version
 
+In Claude Code, open `/plugin`, go to Installed, select the plugin and choose Update now. Or run this in a terminal, with the name of the plugin you installed:
+
 ```
-/plugin marketplace update taxhance
+claude plugin update drake-mcp@taxhance
 ```
+
+Then restart Claude Code, or run `/reload-plugins`.
 
 To get new versions without asking, open `/plugin`, go to Marketplaces, select `taxhance` and turn on auto-update.
 
