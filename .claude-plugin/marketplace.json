@@ -8,12 +8,12 @@
     {
       "name": "drake-mcp",
       "description": "Drake MCP, for Windows. Work with Drake Tax returns from Claude: find clients, read any Drake page, add or correct a form or page with a preview, and undo.",
-      "version": "0.6.10",
+      "version": "0.6.11",
       "homepage": "https://mcp.taxhance.com/drake",
       "source": {
         "source": "archive",
-        "url": "https://releases.taxhance.com/drake-for-claude/drake-for-claude-0.6.10.zip",
-        "sha256": "ace9cd8af7689a77a00d6d730b4b105d5bd94b91a9c4651126313f7b0d22452c"
+        "url": "https://releases.taxhance.com/drake-for-claude/drake-for-claude-0.6.11.zip",
+        "sha256": "2a2151aad0df4b72814ec237a2b3ad88f6f75cbcf6ec1af2074cbb760b1968d3"
       }
     },
     {
