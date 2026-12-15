@@ -1,6 +1,6 @@
 {
   "name": "taxhance",
-  "description": "Taxhance MCP: work with tax returns in Drake Tax and ProConnect Tax from Claude.",
+  "description": "Taxhance MCP: work with tax returns in Drake Tax, ProConnect Tax and Lacerte Tax from Claude.",
   "owner": {
     "name": "Taxhance"
   },
@@ -36,6 +36,17 @@
         "source": "archive",
         "url": "https://releases.taxhance.com/proconnect-for-claude/proconnect-for-claude-mac-0.1.11.zip",
         "sha256": "69103c09572eb5724568b8fbfd3544cd8e36c8bd4b77b1eeb0b15428985abeb3"
+      }
+    },
+    {
+      "name": "lacerte-mcp",
+      "description": "Lacerte MCP, for Windows. Work with Lacerte Tax returns from Claude: find clients, read a return's input screens, fill in boxes with a preview, add state returns, and undo.",
+      "version": "0.1.0",
+      "homepage": "https://mcp.taxhance.com/lacerte",
+      "source": {
+        "source": "archive",
+        "url": "https://releases.taxhance.com/lacerte-mcp/lacerte-mcp-0.1.0.zip",
+        "sha256": "862723ed96e63d9d1bdde695b5fb061ef39f1a331cbcb672e56d0de9dcbd02e6"
       }
     }
   ]
