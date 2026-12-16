@@ -30,12 +30,12 @@
     {
       "name": "proconnect-mcp-mac",
       "description": "ProConnect MCP, for a Mac with Apple silicon (beta). The same plugin as proconnect-mcp; install one of the two, not both.",
-      "version": "0.1.12",
+      "version": "0.1.14",
       "homepage": "https://mcp.taxhance.com/proconnect",
       "source": {
         "source": "archive",
-        "url": "https://releases.taxhance.com/proconnect-for-claude/proconnect-for-claude-mac-0.1.12.zip",
-        "sha256": "b56bdb524118cdf78e9afc2ef593722a11b6b428042ae24906df0bced5daa224"
+        "url": "https://releases.taxhance.com/proconnect-for-claude/proconnect-for-claude-mac-0.1.14.zip",
+        "sha256": "47c0a384d06635636d5f7f40b60ac2470d9d96324e281c8f1407591db146d62b"
       }
     },
     {
