@@ -19,12 +19,12 @@
     {
       "name": "proconnect-mcp",
       "description": "ProConnect MCP, for Windows. Work with ProConnect Tax returns from Claude: find clients, read a return's screens, fill in boxes, add state and city returns, and undo.",
-      "version": "0.1.17",
+      "version": "0.1.18",
       "homepage": "https://mcp.taxhance.com/proconnect",
       "source": {
         "source": "archive",
-        "url": "https://releases.taxhance.com/proconnect-for-claude/proconnect-for-claude-0.1.17.zip",
-        "sha256": "62bac7c7e0fa541ca58b27b08a2c64ee9d9b688492ba621c3e0cd3bf41d603e2"
+        "url": "https://releases.taxhance.com/proconnect-for-claude/proconnect-for-claude-0.1.18.zip",
+        "sha256": "f34fb4c1de8a5864aeb613ab195b6ae75358651561a14efe657666b96577a1f2"
       }
     },
     {
