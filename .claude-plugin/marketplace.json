@@ -41,12 +41,12 @@
     {
       "name": "lacerte-mcp",
       "description": "Lacerte MCP, for Windows. Work with Lacerte Tax returns from Claude: find clients, read a return's input screens, fill in boxes with a preview, add state returns, and undo.",
-      "version": "0.1.13",
+      "version": "0.1.14",
       "homepage": "https://mcp.taxhance.com/lacerte",
       "source": {
         "source": "archive",
-        "url": "https://releases.taxhance.com/lacerte-mcp/lacerte-mcp-0.1.13.zip",
-        "sha256": "c1280d8a3715f194c002fe31a479fba39053c7a132f877a6452cc22c3b38d216"
+        "url": "https://releases.taxhance.com/lacerte-mcp/lacerte-mcp-0.1.14.zip",
+        "sha256": "3aef4d9d1d28cec125199dd6cdbfa8f0a968bc876ac5f67a1c55aaac08667e86"
       }
     }
   ]
